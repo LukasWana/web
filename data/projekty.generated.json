@@ -17,9 +17,29 @@
     0,
     57,
     3,
-    99
+    110
    ],
    "barva": "tyrkys"
+  },
+  {
+   "nazev": "SocialPropagator",
+   "posledni": "2026-11-29",
+   "dni_prace": 1,
+   "tydny": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
+   ],
+   "barva": "zlata"
   },
   {
    "nazev": "EmailRator",
@@ -62,7 +82,7 @@
     239,
     214
    ],
-   "barva": "zlata"
+   "barva": "zelena"
   },
   {
    "nazev": "preludecrm",
@@ -83,7 +103,7 @@
     14,
     221
    ],
-   "barva": "zelena"
+   "barva": "malina"
   },
   {
    "nazev": "FMake",
@@ -104,7 +124,7 @@
     55,
     1
    ],
-   "barva": "malina"
+   "barva": "azur"
   },
   {
    "nazev": "PDFValidator",
@@ -125,7 +145,7 @@
     0,
     3
    ],
-   "barva": "azur"
+   "barva": "modra"
   },
   {
    "nazev": "ADRadarList",
@@ -146,31 +166,15 @@
     0,
     1
    ],
-   "barva": "modra"
-  },
-  {
-   "nazev": "EmailWana",
-   "jazyk": "Python",
-   "posledni": "2026-11-24",
-   "dni_prace": 2,
-   "tydny": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    24
-   ],
    "barva": "purpur"
   }
  ],
  "archiv": [
+  {
+   "nazev": "EmailWana",
+   "jazyk": "Python",
+   "posledni": "2026-11-24"
+  },
   {
    "nazev": "prihlaseni-kodem",
    "jazyk": "HTML",
@@ -462,5 +466,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-11-29T15:17Z"
+ "aktualizovano": "2026-11-29T16:17Z"
 }
