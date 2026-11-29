@@ -3,8 +3,8 @@
   {
    "nazev": "EmailRatorWana",
    "jazyk": "Python",
-   "posledni": "2026-11-28",
-   "dni_prace": 7,
+   "posledni": "2026-11-29",
+   "dni_prace": 8,
    "tydny": [
     0,
     0,
@@ -17,7 +17,7 @@
     0,
     57,
     3,
-    65
+    99
    ],
    "barva": "tyrkys"
   },
@@ -462,5 +462,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-11-29T00:17Z"
+ "aktualizovano": "2026-11-29T15:17Z"
 }
