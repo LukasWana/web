@@ -81,13 +81,13 @@
     7,
     14,
     223,
-    43
+    44
    ],
    "barva": "zelena"
   },
   {
    "nazev": "PsychoZdroje",
-   "jazyk": "JavaScript",
+   "jazyk": "Python",
    "posledni": "2026-11-30",
    "dni_prace": 1,
    "tydny": [
@@ -102,7 +102,7 @@
     0,
     0,
     0,
-    9
+    14
    ],
    "barva": "malina"
   },
@@ -471,5 +471,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-11-30T19:17Z"
+ "aktualizovano": "2026-11-30T20:17Z"
 }
