@@ -60,7 +60,7 @@
     7,
     14,
     223,
-    112
+    117
    ],
    "barva": "zlata"
   },
@@ -81,7 +81,7 @@
     0,
     0,
     0,
-    28
+    48
    ],
    "barva": "zelena"
   },
@@ -471,5 +471,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-01T15:17Z"
+ "aktualizovano": "2026-12-01T16:17Z"
 }
