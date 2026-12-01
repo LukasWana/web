@@ -4,8 +4,8 @@
    "nazev": "EmailRator",
    "popis": "Vytěžování údajů z firemní pošty jazykovými modely, panel v Gmailu",
    "jazyk": "Python",
-   "posledni": "2026-11-30",
-   "dni_prace": 59,
+   "posledni": "2026-12-01",
+   "dni_prace": 60,
    "tydny": [
     0,
     312,
@@ -18,9 +18,30 @@
     304,
     161,
     191,
-    57
+    64
    ],
    "barva": "fialova"
+  },
+  {
+   "nazev": "preludecrm",
+   "jazyk": "TypeScript",
+   "posledni": "2026-12-01",
+   "dni_prace": 25,
+   "tydny": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    670,
+    64,
+    108,
+    7,
+    14,
+    223,
+    60
+   ],
+   "barva": "tyrkys"
   },
   {
    "nazev": "EmailRatorWana",
@@ -41,7 +62,7 @@
     116,
     70
    ],
-   "barva": "tyrkys"
+   "barva": "zlata"
   },
   {
    "nazev": "GEmailRator",
@@ -62,7 +83,7 @@
     0,
     4
    ],
-   "barva": "zlata"
+   "barva": "zelena"
   },
   {
    "nazev": "HAsistent",
@@ -82,27 +103,6 @@
     239,
     214,
     3
-   ],
-   "barva": "zelena"
-  },
-  {
-   "nazev": "preludecrm",
-   "jazyk": "TypeScript",
-   "posledni": "2026-11-30",
-   "dni_prace": 24,
-   "tydny": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    670,
-    64,
-    108,
-    7,
-    14,
-    223,
-    45
    ],
    "barva": "malina"
   },
@@ -471,5 +471,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-01T00:17Z"
+ "aktualizovano": "2026-12-01T10:17Z"
 }
