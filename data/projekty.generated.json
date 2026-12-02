@@ -18,7 +18,7 @@
     304,
     161,
     191,
-    195
+    201
    ],
    "barva": "fialova"
   },
@@ -60,7 +60,7 @@
     7,
     14,
     223,
-    188
+    195
    ],
    "barva": "zlata"
   },
@@ -324,7 +324,7 @@
     38,
     361,
     93,
-    51
+    55
    ],
    "aplikace": [
     {
@@ -471,5 +471,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-02T20:17Z"
+ "aktualizovano": "2026-12-02T21:17Z"
 }
