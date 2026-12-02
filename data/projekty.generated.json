@@ -18,9 +18,30 @@
     304,
     161,
     191,
-    122
+    129
    ],
    "barva": "fialova"
+  },
+  {
+   "nazev": "GEmailRator",
+   "jazyk": "JavaScript",
+   "posledni": "2026-12-02",
+   "dni_prace": 25,
+   "tydny": [
+    0,
+    0,
+    124,
+    38,
+    1,
+    16,
+    0,
+    93,
+    29,
+    8,
+    0,
+    15
+   ],
+   "barva": "tyrkys"
   },
   {
    "nazev": "preludecrm",
@@ -39,28 +60,7 @@
     7,
     14,
     223,
-    133
-   ],
-   "barva": "tyrkys"
-  },
-  {
-   "nazev": "GEmailRator",
-   "jazyk": "JavaScript",
-   "posledni": "2026-12-01",
-   "dni_prace": 24,
-   "tydny": [
-    0,
-    0,
-    124,
-    38,
-    1,
-    16,
-    0,
-    93,
-    29,
-    8,
-    0,
-    14
+    141
    ],
    "barva": "zlata"
   },
@@ -324,7 +324,7 @@
     38,
     361,
     93,
-    8
+    9
    ],
    "aplikace": [
     {
@@ -471,5 +471,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-02T07:17Z"
+ "aktualizovano": "2026-12-02T08:17Z"
 }
