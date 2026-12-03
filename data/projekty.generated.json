@@ -18,9 +18,30 @@
     304,
     161,
     191,
-    201
+    208
    ],
    "barva": "fialova"
+  },
+  {
+   "nazev": "EmailRatorWana",
+   "jazyk": "Python",
+   "posledni": "2026-12-02",
+   "dni_prace": 10,
+   "tydny": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    57,
+    3,
+    116,
+    77
+   ],
+   "barva": "tyrkys"
   },
   {
    "nazev": "GEmailRator",
@@ -41,7 +62,28 @@
     0,
     26
    ],
-   "barva": "tyrkys"
+   "barva": "zlata"
+  },
+  {
+   "nazev": "HAsistent",
+   "jazyk": "Python",
+   "posledni": "2026-12-02",
+   "dni_prace": 14,
+   "tydny": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    83,
+    239,
+    214,
+    7
+   ],
+   "barva": "zelena"
   },
   {
    "nazev": "preludecrm",
@@ -60,9 +102,9 @@
     7,
     14,
     223,
-    195
+    214
    ],
-   "barva": "zlata"
+   "barva": "malina"
   },
   {
    "nazev": "PsychoZdroje",
@@ -82,48 +124,6 @@
     0,
     0,
     94
-   ],
-   "barva": "zelena"
-  },
-  {
-   "nazev": "EmailRatorWana",
-   "jazyk": "Python",
-   "posledni": "2026-11-30",
-   "dni_prace": 9,
-   "tydny": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    57,
-    3,
-    116,
-    70
-   ],
-   "barva": "malina"
-  },
-  {
-   "nazev": "HAsistent",
-   "jazyk": "Python",
-   "posledni": "2026-11-30",
-   "dni_prace": 13,
-   "tydny": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    83,
-    239,
-    214,
-    3
    ],
    "barva": "azur"
   },
@@ -324,7 +324,7 @@
     38,
     361,
     93,
-    55
+    80
    ],
    "aplikace": [
     {
@@ -471,5 +471,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-02T21:17Z"
+ "aktualizovano": "2026-12-03T00:17Z"
 }
