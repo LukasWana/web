@@ -1,6 +1,27 @@
 {
  "aktivni": [
   {
+   "nazev": "HAsistent",
+   "jazyk": "Python",
+   "posledni": "2026-12-05",
+   "dni_prace": 17,
+   "tydny": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    83,
+    239,
+    214,
+    47
+   ],
+   "barva": "tyrkys"
+  },
+  {
    "nazev": "EmailRator",
    "popis": "Vytěžování údajů z firemní pošty jazykovými modely, panel v Gmailu",
    "jazyk": "Python",
@@ -40,27 +61,6 @@
     8,
     0,
     53
-   ],
-   "barva": "tyrkys"
-  },
-  {
-   "nazev": "HAsistent",
-   "jazyk": "Python",
-   "posledni": "2026-12-04",
-   "dni_prace": 16,
-   "tydny": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    83,
-    239,
-    214,
-    39
    ],
    "barva": "zlata"
   },
@@ -324,7 +324,7 @@
     38,
     361,
     93,
-    355
+    375
    ],
    "aplikace": [
     {
@@ -471,5 +471,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-05T10:17Z"
+ "aktualizovano": "2026-12-05T11:17Z"
 }
