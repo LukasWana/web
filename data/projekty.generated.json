@@ -17,7 +17,7 @@
     83,
     239,
     214,
-    83
+    85
    ],
    "barva": "tyrkys"
   },
@@ -38,7 +38,7 @@
     0,
     43,
     0,
-    2
+    3
    ],
    "barva": "zlata"
   },
@@ -324,7 +324,7 @@
     38,
     361,
     93,
-    431
+    439
    ],
    "aplikace": [
     {
@@ -471,5 +471,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-05T15:17Z"
+ "aktualizovano": "2026-12-05T16:17Z"
 }
