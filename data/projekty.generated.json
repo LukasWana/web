@@ -18,9 +18,30 @@
     161,
     191,
     387,
-    50
+    56
    ],
    "barva": "fialova"
+  },
+  {
+   "nazev": "HAsistent",
+   "jazyk": "Python",
+   "posledni": "2026-12-08",
+   "dni_prace": 20,
+   "tydny": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    83,
+    239,
+    214,
+    134,
+    98
+   ],
+   "barva": "tyrkys"
   },
   {
    "nazev": "preludecrm",
@@ -40,27 +61,6 @@
     223,
     351,
     58
-   ],
-   "barva": "tyrkys"
-  },
-  {
-   "nazev": "HAsistent",
-   "jazyk": "Python",
-   "posledni": "2026-12-07",
-   "dni_prace": 19,
-   "tydny": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    83,
-    239,
-    214,
-    134,
-    83
    ],
    "barva": "zlata"
   },
@@ -324,7 +324,7 @@
     361,
     93,
     531,
-    41
+    50
    ],
    "aplikace": [
     {
@@ -471,5 +471,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-08T08:17Z"
+ "aktualizovano": "2026-12-08T09:17Z"
 }
