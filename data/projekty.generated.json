@@ -4,8 +4,8 @@
    "nazev": "EmailRator",
    "popis": "Vytěžování údajů z firemní pošty jazykovými modely, panel v Gmailu",
    "jazyk": "Python",
-   "posledni": "2026-12-07",
-   "dni_prace": 64,
+   "posledni": "2026-12-08",
+   "dni_prace": 65,
    "tydny": [
     312,
     477,
@@ -18,9 +18,30 @@
     161,
     191,
     387,
-    43
+    45
    ],
    "barva": "fialova"
+  },
+  {
+   "nazev": "preludecrm",
+   "jazyk": "TypeScript",
+   "posledni": "2026-12-08",
+   "dni_prace": 30,
+   "tydny": [
+    0,
+    0,
+    0,
+    0,
+    670,
+    64,
+    108,
+    7,
+    14,
+    223,
+    351,
+    56
+   ],
+   "barva": "tyrkys"
   },
   {
    "nazev": "HAsistent",
@@ -40,27 +61,6 @@
     214,
     134,
     83
-   ],
-   "barva": "tyrkys"
-  },
-  {
-   "nazev": "preludecrm",
-   "jazyk": "TypeScript",
-   "posledni": "2026-12-07",
-   "dni_prace": 29,
-   "tydny": [
-    0,
-    0,
-    0,
-    0,
-    670,
-    64,
-    108,
-    7,
-    14,
-    223,
-    351,
-    49
    ],
    "barva": "zlata"
   },
@@ -310,8 +310,8 @@
   {
    "nazev": "Domácí server",
    "popis": "Vlastní aplikace do telefonu (PWA), které běží na mém domácím serveru",
-   "posledni": "2026-12-07",
-   "dni_prace": 61,
+   "posledni": "2026-12-08",
+   "dni_prace": 62,
    "tydny": [
     148,
     71,
@@ -324,7 +324,7 @@
     361,
     93,
     531,
-    33
+    35
    ],
    "aplikace": [
     {
@@ -471,5 +471,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-08T00:17Z"
+ "aktualizovano": "2026-12-08T07:17Z"
 }
