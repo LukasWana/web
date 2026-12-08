@@ -66,7 +66,7 @@
   },
   {
    "nazev": "Huawei",
-   "jazyk": "PowerShell",
+   "jazyk": "Shell",
    "posledni": "2026-12-08",
    "dni_prace": 1,
    "tydny": [
@@ -81,7 +81,7 @@
     0,
     0,
     0,
-    33
+    44
    ],
    "barva": "zelena"
   },
@@ -102,7 +102,7 @@
     14,
     223,
     351,
-    118
+    122
    ],
    "barva": "malina"
   },
@@ -122,7 +122,7 @@
     0,
     0,
     0,
-    7
+    13
    ],
    "barva": "azur"
   },
@@ -480,5 +480,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-08T22:17Z"
+ "aktualizovano": "2026-12-08T23:17Z"
 }
