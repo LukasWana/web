@@ -18,9 +18,30 @@
     161,
     191,
     387,
-    74
+    82
    ],
    "barva": "fialova"
+  },
+  {
+   "nazev": "GEmailRator",
+   "jazyk": "JavaScript",
+   "posledni": "2026-12-08",
+   "dni_prace": 28,
+   "tydny": [
+    0,
+    124,
+    38,
+    1,
+    16,
+    0,
+    93,
+    29,
+    8,
+    0,
+    53,
+    1
+   ],
+   "barva": "tyrkys"
   },
   {
    "nazev": "HAsistent",
@@ -41,10 +62,11 @@
     134,
     110
    ],
-   "barva": "tyrkys"
+   "barva": "zlata"
   },
   {
    "nazev": "Huawei",
+   "jazyk": "PowerShell",
    "posledni": "2026-12-08",
    "dni_prace": 1,
    "tydny": [
@@ -59,9 +81,9 @@
     0,
     0,
     0,
-    6
+    14
    ],
-   "barva": "zlata"
+   "barva": "zelena"
   },
   {
    "nazev": "preludecrm",
@@ -80,9 +102,9 @@
     14,
     223,
     351,
-    87
+    90
    ],
-   "barva": "zelena"
+   "barva": "malina"
   },
   {
    "nazev": "Tailscale-users",
@@ -101,27 +123,6 @@
     43,
     0,
     3,
-    0
-   ],
-   "barva": "malina"
-  },
-  {
-   "nazev": "GEmailRator",
-   "jazyk": "JavaScript",
-   "posledni": "2026-12-04",
-   "dni_prace": 27,
-   "tydny": [
-    0,
-    124,
-    38,
-    1,
-    16,
-    0,
-    93,
-    29,
-    8,
-    0,
-    53,
     0
    ],
    "barva": "azur"
@@ -328,7 +329,7 @@
     361,
     93,
     531,
-    90
+    95
    ],
    "aplikace": [
     {
@@ -475,5 +476,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-08T15:17Z"
+ "aktualizovano": "2026-12-08T16:17Z"
 }
