@@ -44,6 +44,26 @@
    "barva": "tyrkys"
   },
   {
+   "nazev": "Huawei",
+   "posledni": "2026-12-08",
+   "dni_prace": 1,
+   "tydny": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6
+   ],
+   "barva": "zlata"
+  },
+  {
    "nazev": "preludecrm",
    "jazyk": "TypeScript",
    "posledni": "2026-12-08",
@@ -60,9 +80,9 @@
     14,
     223,
     351,
-    81
+    87
    ],
-   "barva": "zlata"
+   "barva": "zelena"
   },
   {
    "nazev": "Tailscale-users",
@@ -83,7 +103,7 @@
     3,
     0
    ],
-   "barva": "zelena"
+   "barva": "malina"
   },
   {
    "nazev": "GEmailRator",
@@ -104,7 +124,7 @@
     53,
     0
    ],
-   "barva": "malina"
+   "barva": "azur"
   },
   {
    "nazev": "EmailRatorWana",
@@ -125,7 +145,7 @@
     77,
     0
    ],
-   "barva": "azur"
+   "barva": "modra"
   },
   {
    "nazev": "PsychoZdroje",
@@ -146,30 +166,14 @@
     94,
     0
    ],
-   "barva": "modra"
-  },
-  {
-   "nazev": "SocialPropagator",
-   "posledni": "2026-11-29",
-   "dni_prace": 1,
-   "tydny": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    2,
-    0,
-    0
-   ],
    "barva": "purpur"
   }
  ],
  "archiv": [
+  {
+   "nazev": "SocialPropagator",
+   "posledni": "2026-11-29"
+  },
   {
    "nazev": "FMake",
    "jazyk": "Python",
@@ -324,7 +328,7 @@
     361,
     93,
     531,
-    88
+    90
    ],
    "aplikace": [
     {
@@ -471,5 +475,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-08T14:17Z"
+ "aktualizovano": "2026-12-08T15:17Z"
 }
