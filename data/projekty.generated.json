@@ -1,6 +1,27 @@
 {
  "aktivni": [
   {
+   "nazev": "Huawei",
+   "jazyk": "Shell",
+   "posledni": "2026-12-09",
+   "dni_prace": 2,
+   "tydny": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    55
+   ],
+   "barva": "tyrkys"
+  },
+  {
    "nazev": "EmailRator",
    "popis": "Vytěžování údajů z firemní pošty jazykovými modely, panel v Gmailu",
    "jazyk": "Python",
@@ -18,7 +39,7 @@
     161,
     191,
     387,
-    82
+    84
    ],
    "barva": "fialova"
   },
@@ -41,7 +62,7 @@
     53,
     2
    ],
-   "barva": "tyrkys"
+   "barva": "zlata"
   },
   {
    "nazev": "HAsistent",
@@ -62,27 +83,6 @@
     134,
     113
    ],
-   "barva": "zlata"
-  },
-  {
-   "nazev": "Huawei",
-   "jazyk": "Shell",
-   "posledni": "2026-12-08",
-   "dni_prace": 1,
-   "tydny": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    44
-   ],
    "barva": "zelena"
   },
   {
@@ -102,7 +102,7 @@
     14,
     223,
     351,
-    122
+    126
    ],
    "barva": "malina"
   },
@@ -480,5 +480,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-08T23:17Z"
+ "aktualizovano": "2026-12-09T00:17Z"
 }
