@@ -22,6 +22,47 @@
    "barva": "tyrkys"
   },
   {
+   "nazev": "preludecrm",
+   "jazyk": "TypeScript",
+   "posledni": "2026-12-09",
+   "dni_prace": 31,
+   "tydny": [
+    0,
+    0,
+    0,
+    0,
+    670,
+    64,
+    108,
+    7,
+    14,
+    223,
+    351,
+    131
+   ],
+   "barva": "zlata"
+  },
+  {
+   "nazev": "SamsungGA40",
+   "posledni": "2026-12-09",
+   "dni_prace": 2,
+   "tydny": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    17
+   ],
+   "barva": "zelena"
+  },
+  {
    "nazev": "EmailRator",
    "popis": "Vytěžování údajů z firemní pošty jazykovými modely, panel v Gmailu",
    "jazyk": "Python",
@@ -62,7 +103,7 @@
     53,
     2
    ],
-   "barva": "zlata"
+   "barva": "malina"
   },
   {
    "nazev": "HAsistent",
@@ -82,47 +123,6 @@
     214,
     134,
     113
-   ],
-   "barva": "zelena"
-  },
-  {
-   "nazev": "preludecrm",
-   "jazyk": "TypeScript",
-   "posledni": "2026-12-08",
-   "dni_prace": 30,
-   "tydny": [
-    0,
-    0,
-    0,
-    0,
-    670,
-    64,
-    108,
-    7,
-    14,
-    223,
-    351,
-    126
-   ],
-   "barva": "malina"
-  },
-  {
-   "nazev": "SamsungGA40",
-   "posledni": "2026-12-08",
-   "dni_prace": 1,
-   "tydny": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    13
    ],
    "barva": "azur"
   },
@@ -480,5 +480,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-09T00:17Z"
+ "aktualizovano": "2026-12-09T01:17Z"
 }
