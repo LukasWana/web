@@ -1,6 +1,27 @@
 {
  "aktivni": [
   {
+   "nazev": "GEmailRator",
+   "jazyk": "JavaScript",
+   "posledni": "2026-12-09",
+   "dni_prace": 29,
+   "tydny": [
+    0,
+    124,
+    38,
+    1,
+    16,
+    0,
+    93,
+    29,
+    8,
+    0,
+    53,
+    10
+   ],
+   "barva": "tyrkys"
+  },
+  {
    "nazev": "Huawei",
    "jazyk": "Shell",
    "posledni": "2026-12-09",
@@ -19,7 +40,7 @@
     0,
     55
    ],
-   "barva": "tyrkys"
+   "barva": "zlata"
   },
   {
    "nazev": "preludecrm",
@@ -38,12 +59,13 @@
     14,
     223,
     351,
-    131
+    136
    ],
-   "barva": "zlata"
+   "barva": "zelena"
   },
   {
    "nazev": "SamsungGA40",
+   "jazyk": "Python",
    "posledni": "2026-12-09",
    "dni_prace": 2,
    "tydny": [
@@ -58,9 +80,9 @@
     0,
     0,
     0,
-    17
+    26
    ],
-   "barva": "zelena"
+   "barva": "malina"
   },
   {
    "nazev": "EmailRator",
@@ -83,27 +105,6 @@
     84
    ],
    "barva": "fialova"
-  },
-  {
-   "nazev": "GEmailRator",
-   "jazyk": "JavaScript",
-   "posledni": "2026-12-08",
-   "dni_prace": 28,
-   "tydny": [
-    0,
-    124,
-    38,
-    1,
-    16,
-    0,
-    93,
-    29,
-    8,
-    0,
-    53,
-    2
-   ],
-   "barva": "malina"
   },
   {
    "nazev": "HAsistent",
@@ -480,5 +481,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-09T01:17Z"
+ "aktualizovano": "2026-12-09T02:17Z"
 }
