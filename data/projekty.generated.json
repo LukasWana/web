@@ -65,7 +65,7 @@
   },
   {
    "nazev": "SamsungGA40",
-   "jazyk": "Python",
+   "jazyk": "Shell",
    "posledni": "2026-12-09",
    "dni_prace": 2,
    "tydny": [
@@ -80,7 +80,7 @@
     0,
     0,
     0,
-    26
+    27
    ],
    "barva": "malina"
   },
@@ -481,5 +481,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-09T02:17Z"
+ "aktualizovano": "2026-12-09T03:17Z"
 }
