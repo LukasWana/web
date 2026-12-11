@@ -43,6 +43,29 @@
    "barva": "zlata"
   },
   {
+   "nazev": "Meditácie",
+   "popis": "Mluvená meditace s afirmacemi na míru, hudba k relaxaci a dýchací cvičení",
+   "jazyk": "JavaScript",
+   "posledni": "2026-12-10",
+   "dni_prace": 2,
+   "tydny": [
+    0,
+    0,
+    0,
+    0,
+    7,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "url": "https://github.com/LukasWana/meditation-app",
+   "barva": "azur"
+  },
+  {
    "nazev": "SamsungGA40",
    "jazyk": "Python",
    "posledni": "2026-12-10",
@@ -125,7 +148,7 @@
     3,
     0
    ],
-   "barva": "azur"
+   "barva": "modra"
   },
   {
    "nazev": "EmailRatorWana",
@@ -146,31 +169,15 @@
     77,
     0
    ],
-   "barva": "modra"
-  },
-  {
-   "nazev": "PsychoZdroje",
-   "jazyk": "Python",
-   "posledni": "2026-12-01",
-   "dni_prace": 2,
-   "tydny": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    94,
-    0
-   ],
    "barva": "purpur"
   }
  ],
  "archiv": [
+  {
+   "nazev": "PsychoZdroje",
+   "jazyk": "Python",
+   "posledni": "2026-12-01"
+  },
   {
    "nazev": "SocialPropagator",
    "posledni": "2026-11-29"
@@ -222,12 +229,6 @@
    "nazev": "whisper-sk-transcriber",
    "jazyk": "Python",
    "posledni": "2026-10-24"
-  },
-  {
-   "nazev": "Meditácie",
-   "jazyk": "JavaScript",
-   "posledni": "2026-10-23",
-   "url": "https://github.com/LukasWana/meditation-app"
   },
   {
    "nazev": "Rodokmen",
@@ -470,5 +471,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-10T23:49Z"
+ "aktualizovano": "2026-12-11T00:17Z"
 }
