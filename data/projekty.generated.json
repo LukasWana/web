@@ -18,7 +18,7 @@
     161,
     191,
     387,
-    120
+    126
    ],
    "barva": "fialova"
   },
@@ -39,7 +39,7 @@
     239,
     214,
     134,
-    130
+    131
    ],
    "barva": "tyrkys"
   },
@@ -60,7 +60,7 @@
     0,
     0,
     0,
-    153
+    155
    ],
    "barva": "zlata"
   },
@@ -81,9 +81,29 @@
     0,
     0,
     94,
-    10
+    15
    ],
    "barva": "zelena"
+  },
+  {
+   "nazev": "PsychoZdrojeGame",
+   "posledni": "2026-12-11",
+   "dni_prace": 1,
+   "tydny": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "barva": "malina"
   },
   {
    "nazev": "SamsungGA40",
@@ -102,9 +122,9 @@
     0,
     0,
     0,
-    206
+    209
    ],
-   "barva": "malina"
+   "barva": "modra"
   },
   {
    "nazev": "Meditácie",
@@ -148,31 +168,15 @@
     53,
     10
    ],
-   "barva": "modra"
-  },
-  {
-   "nazev": "Tailscale-users",
-   "jazyk": "Python",
-   "posledni": "2026-12-05",
-   "dni_prace": 2,
-   "tydny": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    43,
-    0,
-    3,
-    0
-   ],
    "barva": "purpur"
   }
  ],
  "archiv": [
+  {
+   "nazev": "Tailscale-users",
+   "jazyk": "Python",
+   "posledni": "2026-12-05"
+  },
   {
    "nazev": "EmailRatorWana",
    "jazyk": "Python",
@@ -310,8 +314,8 @@
   {
    "nazev": "Domácí server",
    "popis": "Vlastní aplikace do telefonu (PWA), které běží na mém domácím serveru",
-   "posledni": "2026-12-10",
-   "dni_prace": 64,
+   "posledni": "2026-12-11",
+   "dni_prace": 65,
    "tydny": [
     148,
     71,
@@ -324,7 +328,7 @@
     361,
     93,
     531,
-    242
+    250
    ],
    "aplikace": [
     {
@@ -471,5 +475,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-11T14:17Z"
+ "aktualizovano": "2026-12-11T15:17Z"
 }
