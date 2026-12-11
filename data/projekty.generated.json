@@ -60,9 +60,30 @@
     0,
     0,
     0,
-    151
+    153
    ],
    "barva": "zlata"
+  },
+  {
+   "nazev": "PsychoZdroje",
+   "jazyk": "Python",
+   "posledni": "2026-12-11",
+   "dni_prace": 3,
+   "tydny": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    94,
+    8
+   ],
+   "barva": "zelena"
   },
   {
    "nazev": "SamsungGA40",
@@ -83,7 +104,7 @@
     0,
     206
    ],
-   "barva": "zelena"
+   "barva": "malina"
   },
   {
    "nazev": "Meditácie",
@@ -127,7 +148,7 @@
     53,
     10
    ],
-   "barva": "malina"
+   "barva": "modra"
   },
   {
    "nazev": "Tailscale-users",
@@ -148,35 +169,14 @@
     3,
     0
    ],
-   "barva": "modra"
-  },
-  {
-   "nazev": "EmailRatorWana",
-   "jazyk": "Python",
-   "posledni": "2026-12-02",
-   "dni_prace": 10,
-   "tydny": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    57,
-    3,
-    116,
-    77,
-    0
-   ],
    "barva": "purpur"
   }
  ],
  "archiv": [
   {
-   "nazev": "PsychoZdroje",
+   "nazev": "EmailRatorWana",
    "jazyk": "Python",
-   "posledni": "2026-12-01"
+   "posledni": "2026-12-02"
   },
   {
    "nazev": "SocialPropagator",
@@ -471,5 +471,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-11T12:17Z"
+ "aktualizovano": "2026-12-11T13:17Z"
 }
