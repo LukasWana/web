@@ -18,7 +18,7 @@
     161,
     191,
     387,
-    160
+    163
    ],
    "barva": "fialova"
   },
@@ -44,6 +44,27 @@
    "barva": "tyrkys"
   },
   {
+   "nazev": "SamsungGA40",
+   "jazyk": "Python",
+   "posledni": "2026-12-12",
+   "dni_prace": 5,
+   "tydny": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    221
+   ],
+   "barva": "zlata"
+  },
+  {
    "nazev": "HAsistent",
    "jazyk": "Python",
    "posledni": "2026-12-11",
@@ -62,7 +83,7 @@
     134,
     133
    ],
-   "barva": "zlata"
+   "barva": "zelena"
   },
   {
    "nazev": "HuaweiP20",
@@ -83,7 +104,7 @@
     0,
     155
    ],
-   "barva": "zelena"
+   "barva": "malina"
   },
   {
    "nazev": "PsychoZdroje",
@@ -104,7 +125,7 @@
     94,
     15
    ],
-   "barva": "malina"
+   "barva": "modra"
   },
   {
    "nazev": "PsychoZdrojeGame",
@@ -123,27 +144,6 @@
     0,
     0,
     2
-   ],
-   "barva": "modra"
-  },
-  {
-   "nazev": "SamsungGA40",
-   "jazyk": "Python",
-   "posledni": "2026-12-11",
-   "dni_prace": 4,
-   "tydny": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    216
    ],
    "barva": "purpur"
   },
@@ -328,7 +328,7 @@
     361,
     93,
     531,
-    380
+    390
    ],
    "aplikace": [
     {
@@ -475,5 +475,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-12T09:17Z"
+ "aktualizovano": "2026-12-12T10:17Z"
 }
