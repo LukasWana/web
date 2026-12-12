@@ -18,7 +18,7 @@
     161,
     191,
     387,
-    163
+    165
    ],
    "barva": "fialova"
   },
@@ -44,6 +44,27 @@
    "barva": "tyrkys"
   },
   {
+   "nazev": "HuaweiP20",
+   "jazyk": "Shell",
+   "posledni": "2026-12-12",
+   "dni_prace": 5,
+   "tydny": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    157
+   ],
+   "barva": "zlata"
+  },
+  {
    "nazev": "SamsungGA40",
    "jazyk": "Python",
    "posledni": "2026-12-12",
@@ -60,9 +81,9 @@
     0,
     0,
     0,
-    221
+    223
    ],
-   "barva": "zlata"
+   "barva": "zelena"
   },
   {
    "nazev": "HAsistent",
@@ -82,27 +103,6 @@
     214,
     134,
     133
-   ],
-   "barva": "zelena"
-  },
-  {
-   "nazev": "HuaweiP20",
-   "jazyk": "Shell",
-   "posledni": "2026-12-11",
-   "dni_prace": 4,
-   "tydny": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    155
    ],
    "barva": "malina"
   },
@@ -328,7 +328,7 @@
     361,
     93,
     531,
-    392
+    393
    ],
    "aplikace": [
     {
@@ -475,5 +475,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-12T12:17Z"
+ "aktualizovano": "2026-12-12T14:17Z"
 }
