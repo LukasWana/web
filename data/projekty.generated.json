@@ -18,7 +18,7 @@
     161,
     191,
     387,
-    188
+    196
    ],
    "barva": "fialova"
   },
@@ -39,7 +39,7 @@
     8,
     0,
     53,
-    22
+    23
    ],
    "barva": "tyrkys"
   },
@@ -314,8 +314,8 @@
   {
    "nazev": "Domácí server",
    "popis": "Vlastní aplikace do telefonu (PWA), které běží na mém domácím serveru",
-   "posledni": "2026-12-12",
-   "dni_prace": 66,
+   "posledni": "2026-12-13",
+   "dni_prace": 67,
    "tydny": [
     148,
     71,
@@ -328,7 +328,7 @@
     361,
     93,
     531,
-    400
+    414
    ],
    "aplikace": [
     {
@@ -475,5 +475,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-13T08:17Z"
+ "aktualizovano": "2026-12-13T09:17Z"
 }
