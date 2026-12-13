@@ -18,7 +18,7 @@
     161,
     191,
     387,
-    196
+    207
    ],
    "barva": "fialova"
   },
@@ -39,9 +39,51 @@
     8,
     0,
     53,
-    23
+    30
    ],
    "barva": "tyrkys"
+  },
+  {
+   "nazev": "PsychoZdroje",
+   "jazyk": "Python",
+   "posledni": "2026-12-13",
+   "dni_prace": 4,
+   "tydny": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    94,
+    17
+   ],
+   "barva": "zlata"
+  },
+  {
+   "nazev": "SamsungGA40",
+   "jazyk": "Python",
+   "posledni": "2026-12-13",
+   "dni_prace": 6,
+   "tydny": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    229
+   ],
+   "barva": "zelena"
   },
   {
    "nazev": "HuaweiP20",
@@ -62,28 +104,7 @@
     0,
     157
    ],
-   "barva": "zlata"
-  },
-  {
-   "nazev": "SamsungGA40",
-   "jazyk": "Python",
-   "posledni": "2026-12-12",
-   "dni_prace": 5,
-   "tydny": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    226
-   ],
-   "barva": "zelena"
+   "barva": "malina"
   },
   {
    "nazev": "HAsistent",
@@ -103,27 +124,6 @@
     214,
     134,
     133
-   ],
-   "barva": "malina"
-  },
-  {
-   "nazev": "PsychoZdroje",
-   "jazyk": "Python",
-   "posledni": "2026-12-11",
-   "dni_prace": 3,
-   "tydny": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    94,
-    15
    ],
    "barva": "modra"
   },
@@ -328,7 +328,7 @@
     361,
     93,
     531,
-    417
+    421
    ],
    "aplikace": [
     {
@@ -475,5 +475,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-13T10:17Z"
+ "aktualizovano": "2026-12-13T11:17Z"
 }
