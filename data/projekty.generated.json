@@ -1,6 +1,27 @@
 {
  "aktivni": [
   {
+   "nazev": "SamsungGA40",
+   "jazyk": "Python",
+   "posledni": "2026-12-14",
+   "dni_prace": 7,
+   "tydny": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    249,
+    5
+   ],
+   "barva": "tyrkys"
+  },
+  {
    "nazev": "EmailRator",
    "popis": "Vytěžování údajů z firemní pošty jazykovými modely, panel v Gmailu",
    "jazyk": "Python",
@@ -41,7 +62,7 @@
     34,
     0
    ],
-   "barva": "tyrkys"
+   "barva": "zlata"
   },
   {
    "nazev": "PsychoZdroje",
@@ -60,27 +81,6 @@
     0,
     94,
     30,
-    0
-   ],
-   "barva": "zlata"
-  },
-  {
-   "nazev": "SamsungGA40",
-   "jazyk": "Python",
-   "posledni": "2026-12-13",
-   "dni_prace": 6,
-   "tydny": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    249,
     0
    ],
    "barva": "zelena"
@@ -328,7 +328,7 @@
     93,
     531,
     428,
-    1
+    12
    ],
    "aplikace": [
     {
@@ -475,5 +475,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-14T09:17Z"
+ "aktualizovano": "2026-12-14T10:17Z"
 }
