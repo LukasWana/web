@@ -18,7 +18,7 @@
     191,
     387,
     232,
-    132
+    136
    ],
    "barva": "fialova"
   },
@@ -39,7 +39,7 @@
     0,
     53,
     34,
-    11
+    30
    ],
    "barva": "tyrkys"
   },
@@ -328,7 +328,7 @@
     93,
     531,
     428,
-    36
+    37
    ],
    "aplikace": [
     {
@@ -475,5 +475,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-15T13:17Z"
+ "aktualizovano": "2026-12-15T14:17Z"
 }
