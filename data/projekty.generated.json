@@ -18,9 +18,30 @@
     191,
     387,
     232,
-    207
+    217
    ],
    "barva": "fialova"
+  },
+  {
+   "nazev": "FMake",
+   "jazyk": "Python",
+   "posledni": "2026-12-15",
+   "dni_prace": 29,
+   "tydny": [
+    0,
+    0,
+    151,
+    320,
+    54,
+    139,
+    34,
+    55,
+    1,
+    0,
+    0,
+    1
+   ],
+   "barva": "tyrkys"
   },
   {
    "nazev": "GEmailRator",
@@ -39,9 +60,9 @@
     0,
     53,
     34,
-    33
+    35
    ],
-   "barva": "tyrkys"
+   "barva": "zlata"
   },
   {
    "nazev": "SamsungGA40",
@@ -62,7 +83,7 @@
     249,
     5
    ],
-   "barva": "zlata"
+   "barva": "zelena"
   },
   {
    "nazev": "PsychoZdroje",
@@ -83,7 +104,7 @@
     30,
     0
    ],
-   "barva": "zelena"
+   "barva": "malina"
   },
   {
    "nazev": "HuaweiP20",
@@ -104,7 +125,7 @@
     157,
     0
    ],
-   "barva": "malina"
+   "barva": "azur"
   },
   {
    "nazev": "HAsistent",
@@ -146,32 +167,15 @@
     0
    ],
    "barva": "purpur"
-  },
-  {
-   "nazev": "Meditácie",
-   "popis": "Mluvená meditace s afirmacemi na míru, hudba k relaxaci a dýchací cvičení",
-   "jazyk": "JavaScript",
-   "posledni": "2026-12-10",
-   "dni_prace": 2,
-   "tydny": [
-    0,
-    0,
-    0,
-    7,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0
-   ],
-   "url": "https://github.com/LukasWana/meditation-app",
-   "barva": "azur"
   }
  ],
  "archiv": [
+  {
+   "nazev": "Meditácie",
+   "jazyk": "JavaScript",
+   "posledni": "2026-12-10",
+   "url": "https://github.com/LukasWana/meditation-app"
+  },
   {
    "nazev": "Tailscale-users",
    "jazyk": "Python",
@@ -185,11 +189,6 @@
   {
    "nazev": "SocialPropagator",
    "posledni": "2026-11-29"
-  },
-  {
-   "nazev": "FMake",
-   "jazyk": "Python",
-   "posledni": "2026-11-25"
   },
   {
    "nazev": "PDFValidator",
@@ -475,5 +474,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-15T20:17Z"
+ "aktualizovano": "2026-12-15T21:17Z"
 }
