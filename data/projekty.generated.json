@@ -18,15 +18,15 @@
     191,
     387,
     232,
-    400
+    404
    ],
    "barva": "fialova"
   },
   {
    "nazev": "GEmailRator",
    "jazyk": "JavaScript",
-   "posledni": "2026-12-16",
-   "dni_prace": 35,
+   "posledni": "2026-12-17",
+   "dni_prace": 36,
    "tydny": [
     124,
     38,
@@ -39,7 +39,7 @@
     0,
     53,
     34,
-    117
+    130
    ],
    "barva": "tyrkys"
   },
@@ -474,5 +474,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-17T06:17Z"
+ "aktualizovano": "2026-12-17T07:17Z"
 }
