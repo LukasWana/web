@@ -18,9 +18,30 @@
     191,
     387,
     232,
-    492
+    497
    ],
    "barva": "fialova"
+  },
+  {
+   "nazev": "GEmailRator",
+   "jazyk": "JavaScript",
+   "posledni": "2026-12-18",
+   "dni_prace": 37,
+   "tydny": [
+    124,
+    38,
+    1,
+    16,
+    0,
+    93,
+    29,
+    8,
+    0,
+    53,
+    34,
+    201
+   ],
+   "barva": "tyrkys"
   },
   {
    "nazev": "SamsungGA40",
@@ -40,27 +61,6 @@
     0,
     249,
     10
-   ],
-   "barva": "tyrkys"
-  },
-  {
-   "nazev": "GEmailRator",
-   "jazyk": "JavaScript",
-   "posledni": "2026-12-17",
-   "dni_prace": 36,
-   "tydny": [
-    124,
-    38,
-    1,
-    16,
-    0,
-    93,
-    29,
-    8,
-    0,
-    53,
-    34,
-    146
    ],
    "barva": "zlata"
   },
@@ -474,5 +474,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-18T15:17Z"
+ "aktualizovano": "2026-12-18T16:17Z"
 }
