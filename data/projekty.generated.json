@@ -18,9 +18,29 @@
     191,
     387,
     232,
-    497
+    504
    ],
    "barva": "fialova"
+  },
+  {
+   "nazev": "FreeFall",
+   "posledni": "2026-12-18",
+   "dni_prace": 1,
+   "tydny": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
+   ],
+   "barva": "tyrkys"
   },
   {
    "nazev": "GEmailRator",
@@ -39,9 +59,9 @@
     0,
     53,
     34,
-    201
+    202
    ],
-   "barva": "tyrkys"
+   "barva": "zlata"
   },
   {
    "nazev": "SamsungGA40",
@@ -62,7 +82,7 @@
     249,
     10
    ],
-   "barva": "zlata"
+   "barva": "zelena"
   },
   {
    "nazev": "HAsistent",
@@ -83,7 +103,7 @@
     133,
     7
    ],
-   "barva": "zelena"
+   "barva": "malina"
   },
   {
    "nazev": "FMake",
@@ -104,7 +124,7 @@
     0,
     1
    ],
-   "barva": "malina"
+   "barva": "azur"
   },
   {
    "nazev": "PsychoZdroje",
@@ -125,7 +145,7 @@
     30,
     0
    ],
-   "barva": "azur"
+   "barva": "modra"
   },
   {
    "nazev": "HuaweiP20",
@@ -146,30 +166,14 @@
     157,
     0
    ],
-   "barva": "modra"
-  },
-  {
-   "nazev": "PsychoZdrojeGame",
-   "posledni": "2026-12-11",
-   "dni_prace": 1,
-   "tydny": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    2,
-    0
-   ],
    "barva": "purpur"
   }
  ],
  "archiv": [
+  {
+   "nazev": "PsychoZdrojeGame",
+   "posledni": "2026-12-11"
+  },
   {
    "nazev": "Meditácie",
    "jazyk": "JavaScript",
@@ -327,7 +331,7 @@
     93,
     531,
     428,
-    69
+    74
    ],
    "aplikace": [
     {
@@ -474,5 +478,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-18T16:17Z"
+ "aktualizovano": "2026-12-18T17:17Z"
 }
