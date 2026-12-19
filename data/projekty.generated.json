@@ -4,8 +4,8 @@
    "nazev": "EmailRator",
    "popis": "Vytěžování údajů z firemní pošty jazykovými modely, panel v Gmailu",
    "jazyk": "Python",
-   "posledni": "2026-12-18",
-   "dni_prace": 69,
+   "posledni": "2026-12-19",
+   "dni_prace": 70,
    "tydny": [
     477,
     264,
@@ -18,7 +18,7 @@
     191,
     387,
     232,
-    524
+    537
    ],
    "barva": "fialova"
   },
@@ -479,5 +479,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-19T00:17Z"
+ "aktualizovano": "2026-12-19T07:17Z"
 }
