@@ -5,9 +5,8 @@
    "popis": "Vytěžování údajů z firemní pošty jazykovými modely, panel v Gmailu",
    "jazyk": "Python",
    "posledni": "2026-12-20",
-   "dni_prace": 71,
+   "dni_prace": 64,
    "tydny": [
-    477,
     264,
     30,
     70,
@@ -18,7 +17,8 @@
     191,
     387,
     232,
-    704
+    704,
+    0
    ],
    "barva": "fialova"
   },
@@ -26,9 +26,8 @@
    "nazev": "GEmailRator",
    "jazyk": "JavaScript",
    "posledni": "2026-12-20",
-   "dni_prace": 39,
+   "dni_prace": 35,
    "tydny": [
-    124,
     38,
     1,
     16,
@@ -39,7 +38,8 @@
     0,
     53,
     34,
-    244
+    244,
+    0
    ],
    "barva": "tyrkys"
   },
@@ -59,8 +59,8 @@
     0,
     0,
     0,
-    0,
-    16
+    16,
+    0
    ],
    "barva": "zlata"
   },
@@ -79,9 +79,9 @@
     0,
     0,
     0,
-    0,
     249,
-    10
+    10,
+    0
    ],
    "barva": "zelena"
   },
@@ -96,13 +96,13 @@
     0,
     0,
     0,
-    0,
     83,
     239,
     214,
     134,
     133,
-    7
+    7,
+    0
    ],
    "barva": "malina"
   },
@@ -113,7 +113,6 @@
    "dni_prace": 29,
    "tydny": [
     0,
-    0,
     151,
     320,
     54,
@@ -123,7 +122,8 @@
     1,
     0,
     0,
-    1
+    1,
+    0
    ],
    "barva": "azur"
   },
@@ -141,9 +141,9 @@
     0,
     0,
     0,
-    0,
     94,
     30,
+    0,
     0
    ],
    "barva": "modra"
@@ -163,8 +163,8 @@
     0,
     0,
     0,
-    0,
     157,
+    0,
     0
    ],
    "barva": "purpur"
@@ -319,9 +319,8 @@
    "nazev": "Domácí server",
    "popis": "Vlastní aplikace do telefonu (PWA), které běží na mém domácím serveru",
    "posledni": "2026-12-20",
-   "dni_prace": 68,
+   "dni_prace": 62,
    "tydny": [
-    71,
     541,
     260,
     129,
@@ -332,7 +331,8 @@
     93,
     531,
     428,
-    181
+    181,
+    0
    ],
    "aplikace": [
     {
@@ -479,5 +479,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-20T18:17Z"
+ "aktualizovano": "2026-12-21T00:17Z"
 }
