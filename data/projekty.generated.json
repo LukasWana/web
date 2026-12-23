@@ -4,8 +4,8 @@
    "nazev": "EmailRator",
    "popis": "Vytěžování údajů z firemní pošty jazykovými modely, panel v Gmailu",
    "jazyk": "Python",
-   "posledni": "2026-12-22",
-   "dni_prace": 66,
+   "posledni": "2026-12-23",
+   "dni_prace": 67,
    "tydny": [
     264,
     30,
@@ -18,7 +18,7 @@
     387,
     232,
     704,
-    112
+    116
    ],
    "barva": "fialova"
   },
@@ -318,8 +318,8 @@
   {
    "nazev": "Domácí server",
    "popis": "Vlastní aplikace do telefonu (PWA), které běží na mém domácím serveru",
-   "posledni": "2026-12-22",
-   "dni_prace": 63,
+   "posledni": "2026-12-23",
+   "dni_prace": 64,
    "tydny": [
     541,
     260,
@@ -332,7 +332,7 @@
     531,
     428,
     181,
-    126
+    130
    ],
    "aplikace": [
     {
@@ -479,5 +479,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-23T00:17Z"
+ "aktualizovano": "2026-12-23T06:17Z"
 }
