@@ -18,9 +18,30 @@
     387,
     232,
     704,
-    141
+    143
    ],
    "barva": "fialova"
+  },
+  {
+   "nazev": "FMake",
+   "jazyk": "Python",
+   "posledni": "2026-12-23",
+   "dni_prace": 30,
+   "tydny": [
+    0,
+    151,
+    320,
+    54,
+    139,
+    34,
+    55,
+    1,
+    0,
+    0,
+    1,
+    2
+   ],
+   "barva": "tyrkys"
   },
   {
    "nazev": "GEmailRator",
@@ -41,7 +62,7 @@
     244,
     83
    ],
-   "barva": "tyrkys"
+   "barva": "zlata"
   },
   {
    "nazev": "FreeFall",
@@ -62,7 +83,7 @@
     16,
     0
    ],
-   "barva": "zlata"
+   "barva": "zelena"
   },
   {
    "nazev": "SamsungGA40",
@@ -83,7 +104,7 @@
     10,
     0
    ],
-   "barva": "zelena"
+   "barva": "malina"
   },
   {
    "nazev": "HAsistent",
@@ -102,27 +123,6 @@
     134,
     133,
     7,
-    0
-   ],
-   "barva": "malina"
-  },
-  {
-   "nazev": "FMake",
-   "jazyk": "Python",
-   "posledni": "2026-12-15",
-   "dni_prace": 29,
-   "tydny": [
-    0,
-    151,
-    320,
-    54,
-    139,
-    34,
-    55,
-    1,
-    0,
-    0,
-    1,
     0
    ],
    "barva": "azur"
@@ -479,5 +479,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-23T12:17Z"
+ "aktualizovano": "2026-12-23T13:17Z"
 }
