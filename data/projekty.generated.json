@@ -81,7 +81,7 @@
     134,
     133,
     7,
-    11
+    16
    ],
    "barva": "zelena"
   },
@@ -332,7 +332,7 @@
     531,
     428,
     181,
-    208
+    211
    ],
    "aplikace": [
     {
@@ -479,5 +479,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-24T14:17Z"
+ "aktualizovano": "2026-12-24T15:17Z"
 }
