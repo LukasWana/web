@@ -4,8 +4,8 @@
    "nazev": "EmailRator",
    "popis": "Vytěžování údajů z firemní pošty jazykovými modely, panel v Gmailu",
    "jazyk": "Python",
-   "posledni": "2026-12-24",
-   "dni_prace": 68,
+   "posledni": "2026-12-25",
+   "dni_prace": 69,
    "tydny": [
     264,
     30,
@@ -18,15 +18,15 @@
     387,
     232,
     704,
-    228
+    265
    ],
    "barva": "fialova"
   },
   {
    "nazev": "FMake",
    "jazyk": "Python",
-   "posledni": "2026-12-24",
-   "dni_prace": 31,
+   "posledni": "2026-12-25",
+   "dni_prace": 32,
    "tydny": [
     0,
     151,
@@ -39,15 +39,15 @@
     0,
     0,
     1,
-    45
+    66
    ],
    "barva": "tyrkys"
   },
   {
    "nazev": "GEmailRator",
    "jazyk": "JavaScript",
-   "posledni": "2026-12-24",
-   "dni_prace": 38,
+   "posledni": "2026-12-25",
+   "dni_prace": 39,
    "tydny": [
     38,
     1,
@@ -60,7 +60,7 @@
     53,
     34,
     244,
-    101
+    112
    ],
    "barva": "zlata"
   },
@@ -318,8 +318,8 @@
   {
    "nazev": "Domácí server",
    "popis": "Vlastní aplikace do telefonu (PWA), které běží na mém domácím serveru",
-   "posledni": "2026-12-24",
-   "dni_prace": 65,
+   "posledni": "2026-12-25",
+   "dni_prace": 66,
    "tydny": [
     541,
     260,
@@ -332,7 +332,7 @@
     531,
     428,
     181,
-    266
+    281
    ],
    "aplikace": [
     {
@@ -479,5 +479,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-25T01:17Z"
+ "aktualizovano": "2026-12-25T09:17Z"
 }
