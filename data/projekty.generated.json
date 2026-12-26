@@ -39,7 +39,7 @@
     0,
     0,
     1,
-    109
+    115
    ],
    "barva": "tyrkys"
   },
@@ -67,8 +67,8 @@
   {
    "nazev": "HAsistent",
    "jazyk": "Python",
-   "posledni": "2026-12-25",
-   "dni_prace": 32,
+   "posledni": "2026-12-26",
+   "dni_prace": 33,
    "tydny": [
     0,
     0,
@@ -81,7 +81,7 @@
     138,
     153,
     13,
-    153
+    157
    ],
    "barva": "zelena"
   },
@@ -332,7 +332,7 @@
     665,
     561,
     178,
-    375
+    384
    ],
    "aplikace": [
     {
@@ -479,5 +479,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-26T09:17Z"
+ "aktualizovano": "2026-12-26T10:17Z"
 }
