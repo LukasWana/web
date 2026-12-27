@@ -18,9 +18,30 @@
     387,
     232,
     704,
-    368
+    372
    ],
    "barva": "fialova"
+  },
+  {
+   "nazev": "FMake",
+   "jazyk": "Python",
+   "posledni": "2026-12-27",
+   "dni_prace": 34,
+   "tydny": [
+    0,
+    151,
+    320,
+    54,
+    139,
+    34,
+    55,
+    1,
+    0,
+    0,
+    1,
+    151
+   ],
+   "barva": "tyrkys"
   },
   {
    "nazev": "GEmailRator",
@@ -39,28 +60,7 @@
     53,
     34,
     244,
-    235
-   ],
-   "barva": "tyrkys"
-  },
-  {
-   "nazev": "FMake",
-   "jazyk": "Python",
-   "posledni": "2026-12-26",
-   "dni_prace": 33,
-   "tydny": [
-    0,
-    151,
-    320,
-    54,
-    139,
-    34,
-    55,
-    1,
-    0,
-    0,
-    1,
-    149
+    241
    ],
    "barva": "zlata"
   },
@@ -318,8 +318,8 @@
   {
    "nazev": "Domácí server",
    "popis": "Vlastní aplikace do telefonu (PWA), které běží na mém domácím serveru",
-   "posledni": "2026-12-26",
-   "dni_prace": 70,
+   "posledni": "2026-12-27",
+   "dni_prace": 71,
    "tydny": [
     541,
     260,
@@ -332,7 +332,7 @@
     665,
     561,
     178,
-    463
+    470
    ],
    "aplikace": [
     {
@@ -479,5 +479,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-27T08:17Z"
+ "aktualizovano": "2026-12-27T09:17Z"
 }
