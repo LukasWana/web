@@ -18,7 +18,7 @@
     387,
     232,
     704,
-    377
+    383
    ],
    "barva": "fialova"
   },
@@ -39,7 +39,7 @@
     0,
     0,
     1,
-    157
+    159
    ],
    "barva": "tyrkys"
   },
@@ -60,7 +60,7 @@
     53,
     34,
     244,
-    259
+    274
    ],
    "barva": "zlata"
   },
@@ -81,12 +81,13 @@
     138,
     153,
     13,
-    196
+    209
    ],
    "barva": "zelena"
   },
   {
    "nazev": "Miband11",
+   "jazyk": "Python",
    "posledni": "2026-12-27",
    "dni_prace": 1,
    "tydny": [
@@ -101,7 +102,7 @@
     0,
     0,
     0,
-    2
+    15
    ],
    "barva": "malina"
   },
@@ -336,7 +337,7 @@
     665,
     561,
     178,
-    474
+    480
    ],
    "aplikace": [
     {
@@ -483,5 +484,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-27T11:17Z"
+ "aktualizovano": "2026-12-27T13:17Z"
 }
