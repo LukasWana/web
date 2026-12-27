@@ -18,7 +18,7 @@
     387,
     232,
     704,
-    387
+    394
    ],
    "barva": "fialova"
   },
@@ -60,7 +60,7 @@
     53,
     34,
     244,
-    282
+    291
    ],
    "barva": "zlata"
   },
@@ -102,9 +102,30 @@
     0,
     0,
     0,
-    20
+    21
    ],
    "barva": "malina"
+  },
+  {
+   "nazev": "PsychoZdroje",
+   "jazyk": "Python",
+   "posledni": "2026-12-27",
+   "dni_prace": 6,
+   "tydny": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    94,
+    49,
+    5,
+    19
+   ],
+   "barva": "azur"
   },
   {
    "nazev": "FreeFall",
@@ -125,7 +146,7 @@
     16,
     0
    ],
-   "barva": "azur"
+   "barva": "modra"
   },
   {
    "nazev": "SamsungGA40",
@@ -144,27 +165,6 @@
     0,
     249,
     10,
-    0
-   ],
-   "barva": "modra"
-  },
-  {
-   "nazev": "PsychoZdroje",
-   "jazyk": "Python",
-   "posledni": "2026-12-13",
-   "dni_prace": 4,
-   "tydny": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    94,
-    30,
-    0,
     0
    ],
    "barva": "purpur"
@@ -337,7 +337,7 @@
     665,
     561,
     178,
-    482
+    484
    ],
    "aplikace": [
     {
@@ -484,5 +484,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-27T14:17Z"
+ "aktualizovano": "2026-12-27T15:17Z"
 }
