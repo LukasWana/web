@@ -18,7 +18,7 @@
     387,
     232,
     704,
-    373
+    377
    ],
    "barva": "fialova"
   },
@@ -39,7 +39,7 @@
     0,
     0,
     1,
-    154
+    157
    ],
    "barva": "tyrkys"
   },
@@ -60,7 +60,7 @@
     53,
     34,
     244,
-    249
+    259
    ],
    "barva": "zlata"
   },
@@ -81,9 +81,29 @@
     138,
     153,
     13,
-    194
+    196
    ],
    "barva": "zelena"
+  },
+  {
+   "nazev": "Miband11",
+   "posledni": "2026-12-27",
+   "dni_prace": 1,
+   "tydny": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
+   ],
+   "barva": "malina"
   },
   {
    "nazev": "FreeFall",
@@ -104,7 +124,7 @@
     16,
     0
    ],
-   "barva": "malina"
+   "barva": "azur"
   },
   {
    "nazev": "SamsungGA40",
@@ -125,7 +145,7 @@
     10,
     0
    ],
-   "barva": "azur"
+   "barva": "modra"
   },
   {
    "nazev": "PsychoZdroje",
@@ -146,31 +166,15 @@
     0,
     0
    ],
-   "barva": "modra"
-  },
-  {
-   "nazev": "HuaweiP20",
-   "jazyk": "Shell",
-   "posledni": "2026-12-12",
-   "dni_prace": 5,
-   "tydny": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    157,
-    0,
-    0
-   ],
    "barva": "purpur"
   }
  ],
  "archiv": [
+  {
+   "nazev": "HuaweiP20",
+   "jazyk": "Shell",
+   "posledni": "2026-12-12"
+  },
   {
    "nazev": "PsychoZdrojeGame",
    "posledni": "2026-12-11"
@@ -332,7 +336,7 @@
     665,
     561,
     178,
-    471
+    474
    ],
    "aplikace": [
     {
@@ -479,5 +483,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-27T10:17Z"
+ "aktualizovano": "2026-12-27T11:17Z"
 }
