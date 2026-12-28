@@ -18,7 +18,7 @@
     232,
     704,
     415,
-    83
+    86
    ],
    "barva": "fialova"
   },
@@ -39,7 +39,7 @@
     0,
     0,
     0,
-    33
+    47
    ],
    "barva": "tyrkys"
   },
@@ -60,7 +60,7 @@
     0,
     1,
     212,
-    36
+    38
    ],
    "barva": "zlata"
   },
@@ -81,7 +81,7 @@
     34,
     244,
     313,
-    16
+    18
    ],
    "barva": "zelena"
   },
@@ -102,9 +102,30 @@
     153,
     13,
     244,
-    46
+    51
    ],
    "barva": "malina"
+  },
+  {
+   "nazev": "milion",
+   "jazyk": "JavaScript",
+   "posledni": "2026-12-28",
+   "dni_prace": 1,
+   "tydny": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
+   ],
+   "barva": "azur"
   },
   {
    "nazev": "Miband11",
@@ -125,7 +146,7 @@
     21,
     0
    ],
-   "barva": "azur"
+   "barva": "modra"
   },
   {
    "nazev": "PsychoZdroje",
@@ -146,31 +167,15 @@
     39,
     0
    ],
-   "barva": "modra"
-  },
-  {
-   "nazev": "FreeFall",
-   "jazyk": "Shell",
-   "posledni": "2026-12-18",
-   "dni_prace": 1,
-   "tydny": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    16,
-    0,
-    0
-   ],
    "barva": "purpur"
   }
  ],
  "archiv": [
+  {
+   "nazev": "FreeFall",
+   "jazyk": "Shell",
+   "posledni": "2026-12-18"
+  },
   {
    "nazev": "SamsungGA40",
    "jazyk": "Python",
@@ -337,7 +342,7 @@
     561,
     178,
     548,
-    79
+    89
    ],
    "aplikace": [
     {
@@ -484,5 +489,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-28T21:17Z"
+ "aktualizovano": "2026-12-28T22:17Z"
 }
