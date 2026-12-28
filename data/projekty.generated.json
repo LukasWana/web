@@ -18,9 +18,30 @@
     232,
     704,
     415,
-    14
+    19
    ],
    "barva": "fialova"
+  },
+  {
+   "nazev": "FMake",
+   "jazyk": "Python",
+   "posledni": "2026-12-28",
+   "dni_prace": 35,
+   "tydny": [
+    151,
+    320,
+    54,
+    139,
+    34,
+    55,
+    1,
+    0,
+    0,
+    1,
+    212,
+    8
+   ],
+   "barva": "tyrkys"
   },
   {
    "nazev": "HAsistent",
@@ -39,28 +60,7 @@
     153,
     13,
     244,
-    1
-   ],
-   "barva": "tyrkys"
-  },
-  {
-   "nazev": "FMake",
-   "jazyk": "Python",
-   "posledni": "2026-12-27",
-   "dni_prace": 34,
-   "tydny": [
-    151,
-    320,
-    54,
-    139,
-    34,
-    55,
-    1,
-    0,
-    0,
-    1,
-    212,
-    0
+    4
    ],
    "barva": "zlata"
   },
@@ -484,5 +484,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-28T07:17Z"
+ "aktualizovano": "2026-12-28T08:17Z"
 }
