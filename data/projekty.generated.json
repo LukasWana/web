@@ -2,46 +2,26 @@
  "aktivni": [
   {
    "nazev": "EmailRator",
-   "popis": "Vytěžování údajů z firemní pošty jazykovými modely, panel v Gmailu",
+   "popis": "Vytěžování údajů z firemní pošty jazykovými modely, pomocnik pro zakládání zakázek pro Prelude jako doplněk Chrome u Gmailu",
    "jazyk": "Python",
    "posledni": "2026-12-29",
-   "dni_prace": 66,
+   "dni_prace": 68,
    "tydny": [
-    30,
-    70,
+    31,
+    86,
     138,
-    280,
-    304,
-    161,
-    191,
-    387,
-    232,
-    704,
-    415,
-    181
+    373,
+    390,
+    172,
+    307,
+    517,
+    266,
+    948,
+    728,
+    310
    ],
+   "url": "https://github.com/LukasWana/kolodej-dashboard",
    "barva": "fialova"
-  },
-  {
-   "nazev": "EmailRatorWana",
-   "jazyk": "Python",
-   "posledni": "2026-12-29",
-   "dni_prace": 12,
-   "tydny": [
-    0,
-    0,
-    0,
-    0,
-    57,
-    3,
-    116,
-    77,
-    0,
-    0,
-    0,
-    72
-   ],
-   "barva": "tyrkys"
   },
   {
    "nazev": "FMake",
@@ -60,36 +40,16 @@
     0,
     1,
     212,
-    83
+    86
    ],
    "barva": "zlata"
   },
   {
-   "nazev": "GEmailRator",
-   "jazyk": "JavaScript",
-   "posledni": "2026-12-29",
-   "dni_prace": 39,
-   "tydny": [
-    1,
-    16,
-    0,
-    93,
-    29,
-    8,
-    0,
-    53,
-    34,
-    244,
-    313,
-    44
-   ],
-   "barva": "zelena"
-  },
-  {
    "nazev": "HAsistent",
+   "popis": "Hlasový asistent pro počítač s lokálním jazykovým modelem a zvukovými efekty",
    "jazyk": "Python",
    "posledni": "2026-12-29",
-   "dni_prace": 36,
+   "dni_prace": 37,
    "tydny": [
     0,
     0,
@@ -97,13 +57,14 @@
     0,
     83,
     255,
-    237,
+    240,
     138,
-    153,
+    310,
     13,
-    244,
-    85
+    265,
+    86
    ],
+   "url": "https://github.com/LukasWana/prihlaseni-kodem",
    "barva": "malina"
   },
   {
@@ -126,27 +87,6 @@
     18
    ],
    "barva": "azur"
-  },
-  {
-   "nazev": "Miband11",
-   "jazyk": "Python",
-   "posledni": "2026-12-27",
-   "dni_prace": 1,
-   "tydny": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    21,
-    0
-   ],
-   "barva": "modra"
   },
   {
    "nazev": "PsychoZdroje",
@@ -182,11 +122,6 @@
    "posledni": "2026-12-18"
   },
   {
-   "nazev": "HuaweiP20",
-   "jazyk": "Shell",
-   "posledni": "2026-12-12"
-  },
-  {
    "nazev": "PsychoZdrojeGame",
    "posledni": "2026-12-11"
   },
@@ -219,12 +154,6 @@
    "nazev": "EmailWana",
    "jazyk": "Python",
    "posledni": "2026-11-24"
-  },
-  {
-   "nazev": "prihlaseni-kodem",
-   "jazyk": "HTML",
-   "posledni": "2026-11-24",
-   "url": "https://github.com/LukasWana/prihlaseni-kodem"
   },
   {
    "nazev": "PS4Video",
@@ -280,10 +209,10 @@
    "url": "https://github.com/LukasWana/Haluzator.eu"
   },
   {
-   "nazev": "kolodej-dashboard",
-   "jazyk": "JavaScript",
-   "posledni": "2026-03-29",
-   "url": "https://github.com/LukasWana/kolodej-dashboard"
+   "nazev": "ad-radar",
+   "jazyk": "HTML",
+   "posledni": "2026-04-15",
+   "url": "https://github.com/LukasWana/ad-radar"
   },
   {
    "nazev": "OpenAI",
@@ -341,12 +270,12 @@
     561,
     178,
     548,
-    170
+    174
    ],
    "aplikace": [
     {
      "nazev": "Knihy",
-     "popis": "E-knihy a audioknihy: hledání, stažení do knihovny a čtení v telefonu"
+     "popis": "E-knihy a audioknihy: hledání, stažení do knihovny a čtení v telefonu, moznost knihu nahrat do NotebookLLM a offline prevod na hlas"
     },
     {
      "nazev": "Obrázky a fotky",
@@ -386,26 +315,12 @@
    "url": "https://github.com/LukasWana/Haluzator-stable"
   },
   {
-   "nazev": "Ad-radar",
-   "popis": "Denní výběr nejlepších reklamních bannerů ze světových přehlídek a ranní souhrn do Telegramu",
-   "jazyk": "HTML",
-   "posledni": "2026-04-15",
-   "url": "https://github.com/LukasWana/ad-radar",
-   "web": "https://lukaswana.github.io/ad-radar/"
-  },
-  {
    "nazev": "Openclaw",
    "popis": "Testovací web publikovaný přes osobního AI asistenta OpenClaw",
    "jazyk": "HTML",
    "posledni": "2026-04-12",
    "url": "https://github.com/LukasWana/test-openclaw-pages",
    "web": "https://lukaswana.github.io/test-openclaw-pages/"
-  },
-  {
-   "nazev": "Desktop Voice Assistant",
-   "popis": "Hlasový asistent pro počítač s lokálním jazykovým modelem a zvukovými efekty",
-   "jazyk": "Python",
-   "posledni": "2026-03-21"
   },
   {
    "nazev": "TTS-cesky-test",
@@ -433,11 +348,6 @@
    "popis": "Kreslení mandal na Android tabletu s knihovnou vzorových štětců",
    "jazyk": "TypeScript",
    "posledni": "2025-09-19"
-  },
-  {
-   "nazev": "Hlasovy_Asistent",
-   "popis": "Český hlasový asistent v Pythonu: rozpoznání řeči, hlasové příkazy a odpověď syntetickým hlasem",
-   "posledni": "2025-05-16"
   },
   {
    "nazev": "e-Jídelníček",
@@ -488,5 +398,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-29T18:17Z"
+ "aktualizovano": "2026-12-29T19:17Z"
 }
