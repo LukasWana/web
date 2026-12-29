@@ -18,7 +18,7 @@
     232,
     704,
     415,
-    104
+    107
    ],
    "barva": "fialova"
   },
@@ -39,13 +39,13 @@
     0,
     1,
     212,
-    46
+    50
    ],
    "barva": "tyrkys"
   },
   {
    "nazev": "milion",
-   "jazyk": "JavaScript",
+   "jazyk": "HTML",
    "posledni": "2026-12-29",
    "dni_prace": 2,
    "tydny": [
@@ -60,7 +60,7 @@
     0,
     0,
     0,
-    9
+    16
    ],
    "barva": "zlata"
   },
@@ -234,8 +234,7 @@
   {
    "nazev": "emailrator-formulare",
    "jazyk": "HTML",
-   "posledni": "2026-11-06",
-   "url": "https://github.com/LukasWana/emailrator-formulare"
+   "posledni": "2026-11-06"
   },
   {
    "nazev": "kolodej-date",
@@ -342,7 +341,7 @@
     561,
     178,
     548,
-    119
+    121
    ],
    "aplikace": [
     {
@@ -489,5 +488,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-29T07:17Z"
+ "aktualizovano": "2026-12-29T08:17Z"
 }
