@@ -18,9 +18,30 @@
     232,
     704,
     415,
-    130
+    158
    ],
    "barva": "fialova"
+  },
+  {
+   "nazev": "EmailRatorWana",
+   "jazyk": "Python",
+   "posledni": "2026-12-29",
+   "dni_prace": 12,
+   "tydny": [
+    0,
+    0,
+    0,
+    0,
+    57,
+    3,
+    116,
+    77,
+    0,
+    0,
+    0,
+    66
+   ],
+   "barva": "tyrkys"
   },
   {
    "nazev": "FMake",
@@ -39,9 +60,9 @@
     0,
     1,
     212,
-    70
+    75
    ],
-   "barva": "tyrkys"
+   "barva": "zlata"
   },
   {
    "nazev": "GEmailRator",
@@ -62,7 +83,7 @@
     313,
     30
    ],
-   "barva": "zlata"
+   "barva": "zelena"
   },
   {
    "nazev": "HAsistent",
@@ -81,9 +102,9 @@
     153,
     13,
     244,
-    57
+    68
    ],
-   "barva": "zelena"
+   "barva": "malina"
   },
   {
    "nazev": "milion",
@@ -103,27 +124,6 @@
     0,
     0,
     18
-   ],
-   "barva": "malina"
-  },
-  {
-   "nazev": "EmailRatorWana",
-   "jazyk": "Python",
-   "posledni": "2026-12-28",
-   "dni_prace": 11,
-   "tydny": [
-    0,
-    0,
-    0,
-    0,
-    57,
-    3,
-    116,
-    77,
-    0,
-    0,
-    0,
-    47
    ],
    "barva": "azur"
   },
@@ -341,7 +341,7 @@
     561,
     178,
     548,
-    143
+    144
    ],
    "aplikace": [
     {
@@ -488,5 +488,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-29T13:17Z"
+ "aktualizovano": "2026-12-29T15:17Z"
 }
