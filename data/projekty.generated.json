@@ -18,7 +18,7 @@
     232,
     704,
     415,
-    123
+    127
    ],
    "barva": "fialova"
   },
@@ -39,7 +39,7 @@
     0,
     1,
     212,
-    60
+    65
    ],
    "barva": "tyrkys"
   },
@@ -65,6 +65,27 @@
    "barva": "zlata"
   },
   {
+   "nazev": "HAsistent",
+   "jazyk": "Python",
+   "posledni": "2026-12-29",
+   "dni_prace": 36,
+   "tydny": [
+    0,
+    0,
+    0,
+    0,
+    83,
+    255,
+    237,
+    138,
+    153,
+    13,
+    244,
+    54
+   ],
+   "barva": "zelena"
+  },
+  {
    "nazev": "milion",
    "jazyk": "HTML",
    "posledni": "2026-12-29",
@@ -81,9 +102,9 @@
     0,
     0,
     0,
-    17
+    18
    ],
-   "barva": "zelena"
+   "barva": "malina"
   },
   {
    "nazev": "EmailRatorWana",
@@ -103,27 +124,6 @@
     0,
     0,
     47
-   ],
-   "barva": "malina"
-  },
-  {
-   "nazev": "HAsistent",
-   "jazyk": "Python",
-   "posledni": "2026-12-28",
-   "dni_prace": 35,
-   "tydny": [
-    0,
-    0,
-    0,
-    0,
-    83,
-    255,
-    237,
-    138,
-    153,
-    13,
-    244,
-    53
    ],
    "barva": "azur"
   },
@@ -341,7 +341,7 @@
     561,
     178,
     548,
-    140
+    143
    ],
    "aplikace": [
     {
@@ -488,5 +488,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-29T11:17Z"
+ "aktualizovano": "2026-12-29T12:17Z"
 }
