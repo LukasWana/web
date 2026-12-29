@@ -9,8 +9,8 @@
    "tydny": [
     31,
     86,
-    138,
-    373,
+    140,
+    392,
     390,
     172,
     307,
@@ -18,7 +18,7 @@
     266,
     948,
     728,
-    310
+    311
    ],
    "url": "https://github.com/LukasWana/kolodej-dashboard",
    "barva": "fialova"
@@ -49,13 +49,13 @@
    "popis": "Hlasový asistent pro počítač s lokálním jazykovým modelem a zvukovými efekty",
    "jazyk": "Python",
    "posledni": "2026-12-29",
-   "dni_prace": 37,
+   "dni_prace": 39,
    "tydny": [
     0,
     0,
     0,
-    0,
-    83,
+    36,
+    84,
     255,
     240,
     138,
@@ -68,28 +68,30 @@
    "barva": "malina"
   },
   {
-   "nazev": "milion",
-   "jazyk": "HTML",
-   "posledni": "2026-12-29",
-   "dni_prace": 2,
+   "nazev": "PDF validator",
+   "popis": "Kontrola tiskových PDF",
+   "jazyk": "Python",
+   "posledni": "2026-11-25",
+   "dni_prace": 6,
    "tydny": [
     0,
     0,
+    71,
+    46,
+    0,
+    0,
+    3,
     0,
     0,
     0,
     0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    18
+    0
    ],
    "barva": "azur"
   },
   {
    "nazev": "PsychoZdroje",
+   "popis": "Pomucky pro učení psychologie, hledá zdroje a kontroluje progres učení na zkoušky. ",
    "jazyk": "Python",
    "posledni": "2026-12-27",
    "dni_prace": 6,
@@ -108,9 +110,21 @@
     0
    ],
    "barva": "purpur"
+  },
+  {
+   "nazev": "WanGP SD wholepipeline",
+   "popis": "Lokalni modely v 6GB VRAM vytvori scenar na zavolene tema. Navrhnou scenar. Zvoli vhodne voiceovery. Vysledek je video.",
+   "jazyk": "JavaScript",
+   "posledni": "2026-10-10",
+   "barva": "tyrkys"
   }
  ],
  "archiv": [
+  {
+   "nazev": "milion",
+   "jazyk": "HTML",
+   "posledni": "2026-12-29"
+  },
   {
    "nazev": "FreeFall",
    "jazyk": "Shell",
@@ -141,11 +155,6 @@
    "posledni": "2026-11-29"
   },
   {
-   "nazev": "PDFValidator",
-   "jazyk": "Python",
-   "posledni": "2026-11-25"
-  },
-  {
    "nazev": "ADRadarList",
    "jazyk": "HTML",
    "posledni": "2026-11-24"
@@ -156,14 +165,10 @@
    "posledni": "2026-11-24"
   },
   {
-   "nazev": "PS4Video",
-   "jazyk": "HTML",
-   "posledni": "2026-11-10"
-  },
-  {
-   "nazev": "emailrator-formulare",
-   "jazyk": "HTML",
-   "posledni": "2026-11-06"
+   "nazev": "TTS-cesky-test",
+   "jazyk": "Python",
+   "posledni": "2026-11-12",
+   "url": "https://github.com/LukasWana/TTS-cesky-test"
   },
   {
    "nazev": "kolodej-date",
@@ -185,11 +190,6 @@
    "nazev": "chatterbox-server",
    "jazyk": "Python",
    "posledni": "2026-10-17"
-  },
-  {
-   "nazev": "WanGP pipeline",
-   "jazyk": "JavaScript",
-   "posledni": "2026-10-10"
   },
   {
    "nazev": "NakupUX",
@@ -220,10 +220,22 @@
    "posledni": "2024-11-02"
   },
   {
+   "nazev": "GameDice",
+   "jazyk": "CSS",
+   "posledni": "2024-10-10",
+   "url": "https://github.com/LukasWana/GameDice"
+  },
+  {
    "nazev": "stable-diffusion-export",
    "jazyk": "CSS",
    "posledni": "2022-12-12",
    "url": "https://github.com/LukasWana/stable-diffusion-export"
+  },
+  {
+   "nazev": "contyco-cz-quasar",
+   "jazyk": "Vue",
+   "posledni": "2022-09-08",
+   "url": "https://github.com/LukasWana/contyco-cz-quasar"
   },
   {
    "nazev": "quasar-camera-example-app",
@@ -323,13 +335,6 @@
    "web": "https://lukaswana.github.io/test-openclaw-pages/"
   },
   {
-   "nazev": "TTS-cesky-test",
-   "popis": "Offline převod českého textu na řeč a klonování hlasu (XTTS-v2)",
-   "jazyk": "Python",
-   "posledni": "2026-11-12",
-   "url": "https://github.com/LukasWana/TTS-cesky-test"
-  },
-  {
    "nazev": "ZvukStetce.cz",
    "popis": "Web a obchod s ručně psanou japonskou kaligrafií: galerie, prodej a zakázky na objednávku",
    "jazyk": "HTML",
@@ -371,20 +376,6 @@
    ]
   },
   {
-   "nazev": "GameDice",
-   "popis": "Webová hra v kostky pro dva hráče: házej, drž body a dosáhni cílového skóre jako první",
-   "jazyk": "CSS",
-   "posledni": "2024-10-10",
-   "url": "https://github.com/LukasWana/GameDice"
-  },
-  {
-   "nazev": "Contyco.cz quasar",
-   "popis": "Web firmy Contyco.cz, českého dodavatele softwaru",
-   "jazyk": "Vue",
-   "posledni": "2022-09-08",
-   "url": "https://github.com/LukasWana/contyco-cz-quasar"
-  },
-  {
    "nazev": "Chatavpekle.cz",
    "popis": "Web s prezentací pronájmu chaty Chata v pekle",
    "jazyk": "Vue",
@@ -398,5 +389,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-29T19:17Z"
+ "aktualizovano": "2026-12-29T19:23Z"
 }
