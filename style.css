@@ -252,8 +252,8 @@ body {
     position: absolute;
     inset: 0;
     background: var(--kolecko);
-    -webkit-mask: url('img/enso.svg') center / contain no-repeat;
-            mask: url('img/enso.svg') center / contain no-repeat;
+    -webkit-mask: url('img/enso.svg?v=21b6cf1703') center / contain no-repeat;
+            mask: url('img/enso.svg?v=21b6cf1703') center / contain no-repeat;
 }
 
 .vzhled-kolecko[data-akcent] {
@@ -338,8 +338,8 @@ body {
     width: 36px;
     height: 36px;
     background: var(--enso);
-    -webkit-mask: url('img/enso.svg') center / contain no-repeat;
-            mask: url('img/enso.svg') center / contain no-repeat;
+    -webkit-mask: url('img/enso.svg?v=21b6cf1703') center / contain no-repeat;
+            mask: url('img/enso.svg?v=21b6cf1703') center / contain no-repeat;
 }
 
 .vzhled-mini b {
@@ -354,8 +354,8 @@ body {
     height: 6px;
     border-radius: 0;
     background: var(--tah);
-    -webkit-mask: url('img/tah.svg') left center / contain no-repeat;
-            mask: url('img/tah.svg') left center / contain no-repeat;
+    -webkit-mask: url('img/tah.svg?v=620bd95b93') left center / contain no-repeat;
+            mask: url('img/tah.svg?v=620bd95b93') left center / contain no-repeat;
 }
 
 .vzhled-motiv-nazev {
@@ -470,8 +470,8 @@ body {
     aspect-ratio: 1;
     flex: none;
     background: var(--enso);
-    -webkit-mask: url('img/enso.svg') center / contain no-repeat;
-            mask: url('img/enso.svg') center / contain no-repeat;
+    -webkit-mask: url('img/enso.svg?v=21b6cf1703') center / contain no-repeat;
+            mask: url('img/enso.svg?v=21b6cf1703') center / contain no-repeat;
 }
 
 .enso-text h2 {
@@ -602,8 +602,8 @@ body {
     height: 12px;
     margin: 10px auto 0;
     background: var(--tah);
-    -webkit-mask: url('img/tah.svg') center / contain no-repeat;
-            mask: url('img/tah.svg') center / contain no-repeat;
+    -webkit-mask: url('img/tah.svg?v=620bd95b93') center / contain no-repeat;
+            mask: url('img/tah.svg?v=620bd95b93') center / contain no-repeat;
 }
 
 /* Featured Project Section */
@@ -821,14 +821,14 @@ body {
 .social-icon:nth-child(7) { --ikona-barva: color-mix(in oklab, rgb(var(--akcent-3)) 71%, rgb(var(--akcent-2))); }
 .social-icon:nth-child(8) { --ikona-barva: rgb(var(--akcent-3)); }
 
-.ikona-bandcamp { --ikona: url('img/social/bandcamp.svg'); }
-.ikona-behance { --ikona: url('img/social/behance.svg'); }
-.ikona-linkedin { --ikona: url('img/social/linkedin.svg'); }
-.ikona-facebook { --ikona: url('img/social/facebook.svg'); }
-.ikona-youtube { --ikona: url('img/social/youtube.svg'); }
-.ikona-soundcloud { --ikona: url('img/social/soundcloud.svg'); }
-.ikona-github { --ikona: url('img/social/github.svg'); }
-.ikona-instagram { --ikona: url('img/social/instagram.svg'); }
+.ikona-bandcamp { --ikona: url('img/social/bandcamp.svg?v=d0df951088'); }
+.ikona-behance { --ikona: url('img/social/behance.svg?v=495a7a7d48'); }
+.ikona-linkedin { --ikona: url('img/social/linkedin.svg?v=49fbc8c506'); }
+.ikona-facebook { --ikona: url('img/social/facebook.svg?v=b58668b4dd'); }
+.ikona-youtube { --ikona: url('img/social/youtube.svg?v=63bf1202c6'); }
+.ikona-soundcloud { --ikona: url('img/social/soundcloud.svg?v=270d1a6c55'); }
+.ikona-github { --ikona: url('img/social/github.svg?v=971f39a1a1'); }
+.ikona-instagram { --ikona: url('img/social/instagram.svg?v=df87452e18'); }
 
 .social-icon:hover {
     transform: scale(1.15);
@@ -849,8 +849,8 @@ body {
     height: 8px;
     margin: 0 auto 14px;
     background: var(--tah);
-    -webkit-mask: url('img/tah.svg') center / contain no-repeat;
-            mask: url('img/tah.svg') center / contain no-repeat;
+    -webkit-mask: url('img/tah.svg?v=620bd95b93') center / contain no-repeat;
+            mask: url('img/tah.svg?v=620bd95b93') center / contain no-repeat;
 }
 
 /* Responsive */

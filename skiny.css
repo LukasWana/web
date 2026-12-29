@@ -203,7 +203,7 @@
 [data-pozadi="papir"][data-rezim="svetly"] {
     --papir-ton: color-mix(in srgb, rgba(226, 210, 176, .55), rgba(var(--motiv-akcent), .55) var(--papir-dotyk));
     --volba-vzor:
-        url("img/papir-svetly.svg") 0 0 / 640px 640px,
+        url("img/papir-svetly.svg?v=7ae7d8f8e5") 0 0 / 640px 640px,
         linear-gradient(90deg, rgba(165, 125, 65, .34), rgba(165, 125, 65, .12) 5%, transparent 16%, transparent 84%, rgba(165, 125, 65, .12) 95%, rgba(165, 125, 65, .34)),
         radial-gradient(ellipse 85% 80% at 50% 45%, transparent 60%, rgba(170, 130, 70, .18) 100%),
         linear-gradient(var(--papir-ton), var(--papir-ton));
@@ -212,7 +212,7 @@
 [data-pozadi="papir"][data-rezim="tmavy"] {
     --papir-ton: color-mix(in srgb, rgba(120, 95, 60, .16), rgba(var(--motiv-akcent), .16) calc(var(--papir-dotyk) * 2));
     --volba-vzor:
-        url("img/papir-tmavy.svg") 0 0 / 640px 640px,
+        url("img/papir-tmavy.svg?v=b63579acaa") 0 0 / 640px 640px,
         linear-gradient(90deg, rgba(0, 0, 0, .40), rgba(0, 0, 0, .14) 5%, transparent 16%, transparent 84%, rgba(0, 0, 0, .14) 95%, rgba(0, 0, 0, .40)),
         radial-gradient(ellipse 85% 80% at 50% 45%, transparent 60%, rgba(0, 0, 0, .25) 100%),
         linear-gradient(var(--papir-ton), var(--papir-ton));
@@ -241,8 +241,8 @@ html .projekty-karta:hover {
 html[data-skin="inkoust"] body::before {
     background: var(--inkoust);
     opacity: .045;
-    -webkit-mask: url('img/tus.svg') center / 100% 100%;
-            mask: url('img/tus.svg') center / 100% 100%;
+    -webkit-mask: url('img/tus.svg?v=2b89ae946c') center / 100% 100%;
+            mask: url('img/tus.svg?v=2b89ae946c') center / 100% 100%;
 }
 
 html[data-skin="inkoust"] .projekty-karta {
@@ -274,8 +274,8 @@ html[data-skin="teple"] .projekty-karta {
 html[data-skin="hluboka"] body::before {
     background: rgb(var(--akcent-2));
     opacity: .2;
-    -webkit-mask: url('img/hladina.svg') center / 100% 100%;
-            mask: url('img/hladina.svg') center / 100% 100%;
+    -webkit-mask: url('img/hladina.svg?v=6b7449b2d0') center / 100% 100%;
+            mask: url('img/hladina.svg?v=6b7449b2d0') center / 100% 100%;
     animation: hladina 22s ease-in-out infinite alternate;
 }
 
@@ -297,8 +297,8 @@ html[data-skin="priroda"] body::before {
     background: rgb(var(--akcent));
     opacity: .24;
     filter: blur(9px);
-    -webkit-mask: url('img/listi.svg') center / 100% 100%;
-            mask: url('img/listi.svg') center / 100% 100%;
+    -webkit-mask: url('img/listi.svg?v=f9b610ecb8') center / 100% 100%;
+            mask: url('img/listi.svg?v=f9b610ecb8') center / 100% 100%;
     transform-origin: 100% 0;
     animation: vitr 9s ease-in-out infinite alternate;
 }
