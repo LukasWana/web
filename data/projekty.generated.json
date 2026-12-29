@@ -4,8 +4,8 @@
    "nazev": "EmailRator",
    "popis": "Vytěžování údajů z firemní pošty jazykovými modely, panel v Gmailu",
    "jazyk": "Python",
-   "posledni": "2026-12-28",
-   "dni_prace": 65,
+   "posledni": "2026-12-29",
+   "dni_prace": 66,
    "tydny": [
     30,
     70,
@@ -18,9 +18,51 @@
     232,
     704,
     415,
-    99
+    104
    ],
    "barva": "fialova"
+  },
+  {
+   "nazev": "FMake",
+   "jazyk": "Python",
+   "posledni": "2026-12-29",
+   "dni_prace": 36,
+   "tydny": [
+    151,
+    320,
+    54,
+    139,
+    34,
+    55,
+    1,
+    0,
+    0,
+    1,
+    212,
+    46
+   ],
+   "barva": "tyrkys"
+  },
+  {
+   "nazev": "milion",
+   "jazyk": "JavaScript",
+   "posledni": "2026-12-29",
+   "dni_prace": 2,
+   "tydny": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    9
+   ],
+   "barva": "zlata"
   },
   {
    "nazev": "EmailRatorWana",
@@ -41,28 +83,7 @@
     0,
     47
    ],
-   "barva": "tyrkys"
-  },
-  {
-   "nazev": "FMake",
-   "jazyk": "Python",
-   "posledni": "2026-12-28",
-   "dni_prace": 35,
-   "tydny": [
-    151,
-    320,
-    54,
-    139,
-    34,
-    55,
-    1,
-    0,
-    0,
-    1,
-    212,
-    40
-   ],
-   "barva": "zlata"
+   "barva": "zelena"
   },
   {
    "nazev": "GEmailRator",
@@ -83,7 +104,7 @@
     313,
     19
    ],
-   "barva": "zelena"
+   "barva": "malina"
   },
   {
    "nazev": "HAsistent",
@@ -103,27 +124,6 @@
     13,
     244,
     53
-   ],
-   "barva": "malina"
-  },
-  {
-   "nazev": "milion",
-   "jazyk": "JavaScript",
-   "posledni": "2026-12-28",
-   "dni_prace": 1,
-   "tydny": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    5
    ],
    "barva": "azur"
   },
@@ -328,8 +328,8 @@
   {
    "nazev": "Domácí server",
    "popis": "Vlastní aplikace do telefonu (PWA), které běží na mém domácím serveru",
-   "posledni": "2026-12-28",
-   "dni_prace": 65,
+   "posledni": "2026-12-29",
+   "dni_prace": 66,
    "tydny": [
     260,
     129,
@@ -342,7 +342,7 @@
     561,
     178,
     548,
-    116
+    119
    ],
    "aplikace": [
     {
@@ -489,5 +489,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-29T00:17Z"
+ "aktualizovano": "2026-12-29T07:17Z"
 }
