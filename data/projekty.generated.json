@@ -18,7 +18,7 @@
     266,
     948,
     728,
-    352
+    362
    ],
    "url": "https://github.com/LukasWana/kolodej-dashboard",
    "barva": "fialova"
@@ -26,8 +26,8 @@
   {
    "nazev": "FMake",
    "jazyk": "Python",
-   "posledni": "2026-12-29",
-   "dni_prace": 36,
+   "posledni": "2026-12-30",
+   "dni_prace": 37,
    "tydny": [
     151,
     320,
@@ -40,7 +40,7 @@
     0,
     1,
     212,
-    91
+    94
    ],
    "barva": "zlata"
   },
@@ -62,7 +62,7 @@
     310,
     13,
     265,
-    106
+    107
    ],
    "url": "https://github.com/LukasWana/prihlaseni-kodem",
    "barva": "malina"
@@ -389,5 +389,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-30T06:17Z"
+ "aktualizovano": "2026-12-30T07:17Z"
 }
