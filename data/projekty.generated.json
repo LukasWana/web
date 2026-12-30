@@ -5,20 +5,20 @@
    "popis": "Vytěžování údajů z firemní pošty jazykovými modely, pomocnik pro zakládání zakázek pro Prelude jako doplněk Chrome u Gmailu",
    "jazyk": "Python",
    "posledni": "2026-12-30",
-   "dni_prace": 69,
+   "dni_prace": 72,
    "tydny": [
     31,
-    86,
-    140,
-    392,
-    390,
-    172,
-    307,
-    517,
-    266,
-    948,
+    758,
+    213,
+    500,
+    397,
+    186,
+    530,
+    869,
+    567,
+    955,
     728,
-    406
+    409
    ],
    "url": "https://github.com/LukasWana/kolodej-dashboard",
    "barva": "fialova"
@@ -40,7 +40,7 @@
     0,
     1,
     212,
-    102
+    104
    ],
    "barva": "zlata"
   },
@@ -389,5 +389,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-30T11:17Z"
+ "aktualizovano": "2026-12-30T11:59Z"
 }
