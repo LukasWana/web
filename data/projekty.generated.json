@@ -18,7 +18,7 @@
     266,
     948,
     728,
-    389
+    397
    ],
    "url": "https://github.com/LukasWana/kolodej-dashboard",
    "barva": "fialova"
@@ -40,7 +40,7 @@
     0,
     1,
     212,
-    98
+    100
    ],
    "barva": "zlata"
   },
@@ -62,7 +62,7 @@
     310,
     13,
     265,
-    112
+    122
    ],
    "url": "https://github.com/LukasWana/prihlaseni-kodem",
    "barva": "malina"
@@ -389,5 +389,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-30T09:17Z"
+ "aktualizovano": "2026-12-30T10:17Z"
 }
