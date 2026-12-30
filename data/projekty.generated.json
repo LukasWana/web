@@ -5,8 +5,37 @@
    "popis": "Vytěžování údajů z firemní pošty jazykovými modely, pomocnik pro zakládání zakázek pro Prelude jako doplněk Chrome u Gmailu",
    "jazyk": "Python",
    "posledni": "2026-12-30",
-   "dni_prace": 72,
+   "dni_prace": 93,
    "tydny": [
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    312,
+    601,
+    302,
     31,
     758,
     213,
@@ -18,10 +47,11 @@
     567,
     955,
     728,
-    418
+    420
    ],
    "url": "https://github.com/LukasWana/kolodej-dashboard",
-   "barva": "fialova"
+   "barva": "fialova",
+   "od": "2026-03-28"
   },
   {
    "nazev": "FMake",
@@ -40,17 +70,92 @@
     0,
     1,
     212,
-    104
+    107
    ],
-   "barva": "zlata"
+   "barva": "zlata",
+   "od": "2026-10-16"
   },
   {
    "nazev": "HAsistent",
    "popis": "Hlasový asistent pro počítač s lokálním jazykovým modelem a zvukovými efekty",
    "jazyk": "Python",
    "posledni": "2026-12-30",
-   "dni_prace": 40,
+   "dni_prace": 80,
    "tydny": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    94,
+    63,
+    70,
+    57,
+    37,
+    79,
+    31,
+    10,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -62,10 +167,11 @@
     310,
     13,
     265,
-    125
+    128
    ],
    "url": "https://github.com/LukasWana/prihlaseni-kodem",
-   "barva": "malina"
+   "barva": "malina",
+   "od": "2025-05-16"
   },
   {
    "nazev": "PDF validator",
@@ -74,8 +180,6 @@
    "posledni": "2026-11-25",
    "dni_prace": 6,
    "tydny": [
-    0,
-    0,
     71,
     46,
     0,
@@ -87,7 +191,8 @@
     0,
     0
    ],
-   "barva": "azur"
+   "barva": "azur",
+   "od": "2026-10-30"
   },
   {
    "nazev": "PsychoZdroje",
@@ -96,27 +201,45 @@
    "posledni": "2026-12-27",
    "dni_prace": 6,
    "tydny": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
     94,
     49,
     5,
     39,
     0
    ],
-   "barva": "purpur"
+   "barva": "purpur",
+   "od": "2026-11-30"
   },
   {
    "nazev": "WanGP SD wholepipeline",
    "popis": "Lokalni modely v 6GB VRAM vytvori scenar na zavolene tema. Navrhnou scenar. Zvoli vhodne voiceovery. Vysledek je video.",
    "jazyk": "JavaScript",
    "posledni": "2026-10-10",
-   "barva": "tyrkys"
+   "dni_prace": 37,
+   "tydny": [
+    24,
+    101,
+    80,
+    67,
+    167,
+    160,
+    112,
+    58,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "barva": "tyrkys",
+   "od": "2026-08-21"
   }
  ],
  "archiv": [
@@ -269,8 +392,15 @@
    "nazev": "Domácí server",
    "popis": "Vlastní aplikace do telefonu (PWA), které běží na mém domácím serveru",
    "posledni": "2026-12-30",
-   "dni_prace": 67,
+   "dni_prace": 106,
    "tydny": [
+    85,
+    199,
+    160,
+    95,
+    148,
+    71,
+    541,
     260,
     129,
     109,
@@ -309,7 +439,8 @@
      "nazev": "Vzhled UI",
      "popis": "Jedno nastavení tématu, písma a rozložení pro všechny moje aplikace"
     }
-   ]
+   ],
+   "od": "2026-08-28"
   }
  ],
  "starsi": [
@@ -389,5 +520,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-30T13:17Z"
+ "aktualizovano": "2026-12-30T13:43Z"
 }
