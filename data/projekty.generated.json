@@ -43,7 +43,7 @@
     0,
     1,
     212,
-    133
+    135
    ],
    "barva": "zlata",
    "od": "2026-10-16"
@@ -140,7 +140,7 @@
     310,
     13,
     265,
-    194
+    197
    ],
    "url": "https://github.com/LukasWana/prihlaseni-kodem",
    "barva": "malina",
@@ -391,7 +391,7 @@
     561,
     178,
     548,
-    275
+    288
    ],
    "aplikace": [
     {
@@ -499,5 +499,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-31T18:17Z"
+ "aktualizovano": "2026-12-31T19:17Z"
 }
