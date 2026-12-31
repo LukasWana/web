@@ -4,8 +4,8 @@
    "nazev": "EmailRator",
    "popis": "Vytěžování údajů z firemní pošty jazykovými modely, pomocnik pro zakládání zakázek pro Prelude jako doplněk Chrome u Gmailu",
    "jazyk": "Python",
-   "posledni": "2026-12-30",
-   "dni_prace": 91,
+   "posledni": "2026-12-31",
+   "dni_prace": 92,
    "tydny": [
     312,
     601,
@@ -21,7 +21,7 @@
     567,
     955,
     728,
-    483
+    499
    ],
    "barva": "fialova",
    "od": "2026-09-23"
@@ -52,8 +52,8 @@
    "nazev": "HAsistent",
    "popis": "Hlasový asistent pro počítač s lokálním jazykovým modelem a zvukovými efekty",
    "jazyk": "Python",
-   "posledni": "2026-12-30",
-   "dni_prace": 80,
+   "posledni": "2026-12-31",
+   "dni_prace": 81,
    "tydny": [
     1,
     0,
@@ -140,7 +140,7 @@
     310,
     13,
     265,
-    156
+    158
    ],
    "url": "https://github.com/LukasWana/prihlaseni-kodem",
    "barva": "malina",
@@ -499,5 +499,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-30T21:17Z"
+ "aktualizovano": "2026-12-31T00:17Z"
 }
