@@ -21,7 +21,7 @@
     567,
     955,
     728,
-    499
+    502
    ],
    "barva": "fialova",
    "od": "2026-09-23"
@@ -140,7 +140,7 @@
     310,
     13,
     265,
-    158
+    165
    ],
    "url": "https://github.com/LukasWana/prihlaseni-kodem",
    "barva": "malina",
@@ -370,8 +370,8 @@
   {
    "nazev": "Domácí server",
    "popis": "Vlastní aplikace do telefonu (PWA), které běží na mém domácím serveru",
-   "posledni": "2026-12-30",
-   "dni_prace": 106,
+   "posledni": "2026-12-31",
+   "dni_prace": 107,
    "tydny": [
     85,
     199,
@@ -391,7 +391,7 @@
     561,
     178,
     548,
-    242
+    244
    ],
    "aplikace": [
     {
@@ -499,5 +499,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2026-12-31T01:17Z"
+ "aktualizovano": "2026-12-31T07:17Z"
 }
