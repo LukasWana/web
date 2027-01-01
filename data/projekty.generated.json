@@ -29,8 +29,8 @@
   {
    "nazev": "FMake",
    "jazyk": "Python",
-   "posledni": "2026-12-31",
-   "dni_prace": 38,
+   "posledni": "2027-01-01",
+   "dni_prace": 39,
    "tydny": [
     151,
     320,
@@ -43,7 +43,7 @@
     0,
     1,
     212,
-    139
+    143
    ],
    "barva": "zlata",
    "od": "2026-10-16"
@@ -499,5 +499,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2027-01-01T18:17Z"
+ "aktualizovano": "2027-01-01T19:17Z"
 }
