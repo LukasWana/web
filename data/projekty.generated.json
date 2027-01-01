@@ -4,8 +4,8 @@
    "nazev": "EmailRator",
    "popis": "Vytěžování údajů z firemní pošty jazykovými modely, pomocnik pro zakládání zakázek pro Prelude jako doplněk Chrome u Gmailu",
    "jazyk": "Python",
-   "posledni": "2026-12-31",
-   "dni_prace": 92,
+   "posledni": "2027-01-01",
+   "dni_prace": 93,
    "tydny": [
     312,
     601,
@@ -21,7 +21,7 @@
     568,
     955,
     728,
-    591
+    593
    ],
    "barva": "fialova",
    "od": "2026-09-23"
@@ -499,5 +499,5 @@
    "web": "https://sunset-apartment.com/"
   }
  ],
- "aktualizovano": "2027-01-01T00:17Z"
+ "aktualizovano": "2027-01-01T17:17Z"
 }
